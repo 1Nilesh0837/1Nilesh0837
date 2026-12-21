@@ -40,12 +40,12 @@
   <em><b>📡 Live Repository Feed · Automatically updates whenever a new project is uploaded</b></em>
 </p>
 
-<a href="https://github.com/1Nilesh0837/Triangulate">
-  <img width="48.5%" src="assets/project-card-1.svg" alt="Triangulate" />
+<a href="https://github.com/1Nilesh0837/kisandb">
+  <img width="48.5%" src="assets/project-card-1.svg" alt="kisandb" />
 </a>
 &nbsp;
-<a href="https://github.com/1Nilesh0837/WebPulse-Analytics">
-  <img width="48.5%" src="assets/project-card-2.svg" alt="WebPulse-Analytics" />
+<a href="https://github.com/1Nilesh0837/End-to-End-MLOps-Pipeline">
+  <img width="48.5%" src="assets/project-card-2.svg" alt="End-to-End-MLOps-Pipeline" />
 </a>
 
 </div>
