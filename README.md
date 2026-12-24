@@ -40,12 +40,12 @@
   <em><b>📡 Live Repository Feed · Automatically updates whenever a new project is uploaded</b></em>
 </p>
 
-<a href="https://github.com/1Nilesh0837/kisandb">
-  <img width="48.5%" src="assets/project-card-1.svg" alt="kisandb" />
+<a href="https://github.com/1Nilesh0837/War-room">
+  <img width="48.5%" src="assets/project-card-1.svg" alt="War-room" />
 </a>
 &nbsp;
-<a href="https://github.com/1Nilesh0837/End-to-End-MLOps-Pipeline">
-  <img width="48.5%" src="assets/project-card-2.svg" alt="End-to-End-MLOps-Pipeline" />
+<a href="https://github.com/1Nilesh0837/Mandate-Intelligence-Loop">
+  <img width="48.5%" src="assets/project-card-2.svg" alt="Mandate-Intelligence-Loop" />
 </a>
 
 </div>
