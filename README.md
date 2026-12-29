@@ -40,12 +40,12 @@
   <em><b>📡 Live Repository Feed · Automatically updates whenever a new project is uploaded</b></em>
 </p>
 
-<a href="https://github.com/1Nilesh0837/Saakshi">
-  <img width="48.5%" src="assets/project-card-1.svg" alt="Saakshi" />
+<a href="https://github.com/1Nilesh0837/AI-Predictive-Maintenance-System">
+  <img width="48.5%" src="assets/project-card-1.svg" alt="AI-Predictive-Maintenance-System" />
 </a>
 &nbsp;
-<a href="https://github.com/1Nilesh0837/War-room">
-  <img width="48.5%" src="assets/project-card-2.svg" alt="War-room" />
+<a href="https://github.com/1Nilesh0837/Saakshi">
+  <img width="48.5%" src="assets/project-card-2.svg" alt="Saakshi" />
 </a>
 
 </div>
